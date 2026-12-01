@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Item CiID="662023672" Class="CiModel"><CiModel Class="CiModel" LocalName="&amp;ASCXXMM1_665395512" ChangedByUser="0" Scope="662022680"><Attributes><Item /><Item><CiaCString Class="CiaCString" String="&amp;ASC.subckt XXMM1_665395512 2 1 
+I_multi_meter 1 2 DC 1.000000e-008
+R_multi_meter 2 1 1.000000e+018
+.ends" /></Item><Item><CiaParamList Class="CiaParamList"><doubles /><strings /><parameters /><paramindicators /></CiaParamList></Item><Item><CiaModelDataRefCount Class="CiaModelDataRefCount" RefCnt="1" /></Item></Attributes></CiModel></Item>
